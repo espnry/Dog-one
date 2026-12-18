@@ -196,3 +196,14 @@ Vertical 9:16 handheld phone video inside a bright H&M store: white walls, light
 - H1 drop copies source v1 (2.8–4.5s): the rolled log is held at the face, the top edge tips forward so the hood face shows, the roll unrolls straight down to the floor with the legs swinging out, and the hood stays held in front of the face, so each person becomes a life-size standing dog with only their socks showing.
 - H1 v4: `92645569-7bf8-4aa9-b1b1-b342e5b0cd53` (6s, 720p)
 - H2: waiting on RJ's instructions.
+
+## Round 5 (Dec 18)
+**H1 v5:** the hood sits on TOP of the bundle, facing camera, during the whole "Three, two, one, let's see how it comes out". Then the bundle is lowered to the chest and dropped so the onesie hangs from the hood at chest height. Shown off, never worn, faces visible. A real golden sniffs the paw feet. `270c6e78-e366-4ced-bf70-7826358d7266`
+
+**H2: "Me waiting for my dog to get back from the groomer"** (4 clips = the source's 4 cuts, English bulldog onesie, no dog until the door)
+| Clip | Beat | Job ID |
+|---|---|---|
+| 2A | At the window, sad, looks back over her shoulder | d4823c78-96e7-4cc9-b754-3bbd963d4712 |
+| 2B | On the couch on her phone, sad, drops the phone and sighs | 64391a9a-6457-40ac-86e8-a48ce90e19e0 |
+| 2C | Doorbell rings, she lights up and runs to the door | ca616f95-b1e8-4b21-8011-2d483ec97afd |
+| 2D | Opens the door: the freshly groomed bulldog in a bandana with the groomer, dog runs into her arms | 8d8f4a81-d69e-4b18-bf12-66d3c4004d30 |
