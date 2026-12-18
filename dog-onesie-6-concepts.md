@@ -247,3 +247,16 @@ Vertical 9:16 handheld phone video inside a bright H&M store: white walls, light
 ## Round 11 (Dec 18)
 - **H6 v2** `101a4f68-c934-4cb9-a37a-f0bc717a5638` (4s): queue only, H&M logo visible the whole time, onesies held folded at the waist with faces visible. No pickup scene.
 - **H5 v2** `93c43200-0f1d-40bd-8567-a4fd4f5b38cc` (5s): "POV: You finally match with your dog", candid PupSocks-style iPhone look, English bulldog. She and the real bulldog lie belly-up side by side on the bed in the same pose; the dog wakes, rolls over, sniffs the hood and licks her face.
+
+---
+# FINAL HOOKS (locked Dec 18, pending RJ review)
+| # | Hook | Onesie | Job ID |
+|---|---|---|---|
+| 1 | Send this to someone who'd wear this with you (3-2-1, Christmas) | Golden + lab | cfd57db5-8f38-471a-adfa-71ba8ff7692c |
+| 2 | Me waiting for my dog to get back from the groomer (window) | English bulldog | d4823c78-96e7-4cc9-b754-3bbd963d4712 |
+| 3 | The perfect gift for a dog mom doesnt exi (hood pull) | French bulldog | 768c4401-84b7-4630-8b9b-b250ba59b1b5 |
+| 4 | Every dog mom NEEDS to see this (unwrap) | Lab | dd0df4cc-0197-4944-944c-e579cf3996a4 |
+| 5 | POV: You finally match with your dog (bed) | English bulldog | 93c43200-0f1d-40bd-8567-a4fd4f5b38cc |
+| 6 | Send this to a dog mom who'd wear this with you, H&M X Dog Moms | All 4 | 101a4f68-c934-4cb9-a37a-f0bc717a5638 |
+
+**Showcase clips already made:** H2: couch `64391a9a`, doorbell→door `d1ce57aa` · H3: from behind `8e9b166d`, chase `59b30497`, gag 5 `a8ee79cd` · H4: mirror `de685ef4`
