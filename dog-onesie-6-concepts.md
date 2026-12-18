@@ -234,3 +234,12 @@ Vertical 9:16 handheld phone video inside a bright H&M store: white walls, light
 - 3D gag: RJ is picking from the 10 gag options (not generated yet).
 - **3D gag 5 (dog bed stolen)** `a8ee79cd-0dae-45cd-a61f-877e263747b7`: she's curled up in the frenchie's bed, the real frenchie climbs on and sits on her, the boyfriend laughs. Replaces `f0997db2`.
 - H4B mirror `bcd3230f` done.
+
+## Round 10 (Dec 18)
+**Dog reaction bank (use these for real-dog beats):** head tilt one side then the other · ears shoot up + body freeze · hops off the bed and trots over · sniffs paw feet → legs → hood · whole-body wiggle · play bow + bounce · jumps up with front paws on her · excited bark/whine, dancing front feet · spins/zoomies · licks face, nose nudges · paws at her leg · rolls over for belly rubs.
+
+| Clip | Job ID | Notes |
+|---|---|---|
+| H4B v2 mirror (6s) | de685ef4-6c7e-494a-a113-0e5b4b7ef46d | Zip stops at mid-chest. Dog: ears up/freeze → head tilts → jumps off bed → sniffs feet, whole-body wiggle → play bow + bark → jumps up, licks hood. Replaces bcd3230f. |
+| H5 yoga (5s) | 88e8a5fd-7e69-44bc-b036-a31cbb51ed53 | Downward dog, golden worn correctly (face upside down in the hood). Real golden sniffs the paw feet, tilts its head, confused look at camera. |
+| H6 H&M (5s) | c1d2fb0d-f6d1-4acb-820c-77e79b093ba9 | Prompt only. Queue of girls hugging all 4 onesies, then a hand grabs a golden off the table. |
