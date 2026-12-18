@@ -216,3 +216,14 @@ Vertical 9:16 handheld phone video inside a bright H&M store: white walls, light
 ## Round 7 (Dec 18)
 - **H3** `768c4401-84b7-4630-8b9b-b250ba59b1b5` (5s): the boyfriend pulls the oversized French bulldog hood up onto her head from behind. It sits on top like a giant hat with her face visible. She turns to camera laughing, and the real frenchie on the sofa sits up and tilts its head. Brick-wall city apartment with a Christmas tree.
 - **H4** `1d528035-18f4-410f-89d1-3f2ad54b8a84` (4s): POV unwrap on the couch, lab onesie out of a zip bag, hood held next to the real yellow lab's face, the dog sniffs and tilts its head. Christmas living room.
+
+## Round 8 (Dec 18)
+**H3: 4-clip sequence (follows the source):**
+| Clip | Beat | Job ID |
+|---|---|---|
+| 3A | He pulls the hood onto her (approved) | 768c4401-84b7-4630-8b9b-b250ba59b1b5 |
+| 3B | From behind: he pulls his own hood on, city window | 8e9b166d-b7ce-46e0-a3a1-69b0725452f6 |
+| 3C | Hallway: the real frenchie chases both of them (both wearing) | 59b30497-bfb8-41e1-8b65-2bbfa363f9bb |
+| 3D | Kitchen gag: both on all fours barking at the frenchie, it barks back and zooms | f0997db2-51d2-4641-b47f-f2ac78a5f5da |
+
+**H4 v2** `dd0df4cc-0197-4944-944c-e579cf3996a4`: the FULL onesie comes out of the bag (body, sleeves, legs, paw feet), the hood is held beside the real lab's head with both faces visible, the dog sniffs and tilts its head. (v1 `1d528035` replaced.)
