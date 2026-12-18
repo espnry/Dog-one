@@ -176,3 +176,17 @@ Vertical 9:16 handheld phone video inside a bright H&M store: white walls, light
 | H2 v1 | b2196676-9b90-41a2-8aa7-0ef8d7efe6b7 | rejected, hood blinked |
 | H1 v2 (321) | 1b7e80af-be27-428c-9802-50f3c0b353b9 | rendering |
 | H2 v2 (static hood) | f77c2e75-cee3-48ea-a543-25d437353025 | rendering |
+
+---
+## RJ notes, round 3 (Dec 18). LOCKED
+- **No stills or start frames of any kind.** Videos are prompt-only, with the 4 masters as image_references. (Worn-fit still 0e1627e9 rejected: quality not RJ's realism.)
+- **HOW IT'S WORN** (every worn clip): the hood is a huge oversized stuffed dog head, about twice the size of her head, sitting on top of her head like a giant plush hat. The dog's face and ears sit on the crown, facing forward above her forehead. Her own face is fully uncovered inside the hood opening, with hair showing at the sides. The zipper is open to mid-chest, so the collar is loose and a tee shows underneath. The body is loose and oversized. (Jellycat-style hood.)
+- **STATIC HOOD**: an inanimate stuffed object with fixed sewn-on eyes and a stitched nose and mouth. It never blinks and its face never moves.
+- **REALISM**: the iphone-12-realism camera block verbatim at the end, plus the people line (skin texture, pores, asymmetry, unposed). Ban words are kept out: cozy, warm glow, cinematic, moody, etc. Light is "flat even daylight / ceiling light".
+
+| Clip | Job ID | Status |
+|---|---|---|
+| H1 v2 | 1b7e80af-be27-428c-9802-50f3c0b353b9 | superseded |
+| H2 v2 | f77c2e75-cee3-48ea-a543-25d437353025 | rejected: wrong fit |
+| H1 v3 (321, oversized hoods, realism) | 8484ef11-20f4-45f1-b613-5f4fdbd88dfa | rendering |
+| H2 v3 (worn correctly, realism) | aeaef716-feb6-4fdb-91de-e3f5a6d5818c | rendering |
