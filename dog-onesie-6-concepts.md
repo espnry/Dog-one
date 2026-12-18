@@ -314,3 +314,10 @@ RJ asked for the couple to bend as they count.
 - **H1 v7B** `ae2f9098-4c18-47f9-a9ed-bd2a9ba17a51` (USED): they go lower on each count down to a deep squat on "One", pop up on "let's see how it comes out", then drop and hold out by the ears.
 - H1 v7A `1ebda964-f9ae-440d-845f-59dbf893dee4` (alt): knee dips on each count; the bend barely reads (one visible dip).
 - VIDEO 1 v3 = ae2f9098 → fb3ff31a → eecdfcb9 → 4df5b0dc (21s).
+
+## Round 15 (Dec 18): Video 2 new hook, "Me and my dog waiting for my husband to get back"
+RJ corrected the hook (it isn't the groomer).
+- **2A v4** `125ea12b-f4a3-4af6-a720-2aa35e94070e` (4s): she and the real English bulldog wait at the window together, sigh and whine, she looks back over her shoulder.
+- 2B couch/phone `64391a9a` kept.
+- **2C+D v2** `2ad3c644-d9ce-4e04-8112-f176b3fdb6c9` (8s): doorbell, she and the bulldog race down the hall, she stumbles and catches herself on the wall, opens the door to her husband (navy puffer, duffel bag), hug, the bulldog jumps up on his legs.
+- VIDEO 2 v2 = 125ea12b → 64391a9a → 2ad3c644 (16s), file VIDEO2_waiting_for_husband.mp4.
