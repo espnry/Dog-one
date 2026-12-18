@@ -163,3 +163,16 @@ Vertical 9:16 phone shot propped on the floor at hip height in a living room: wa
 
 ### H6: "Send this to a dog mom who'd wear this with you" (H&M X Dog Moms)
 Vertical 9:16 handheld phone video inside a bright H&M store: white walls, light wood floor, rails of beige and black clothing, recessed ceiling spots, a red H&M logo on the back wall above the white checkout counters. 0–2s: the camera walks slowly forward alongside the checkout queue of young women between the black belt stanchions; each woman hugs a folded pinned dog onesie with its dog-head hood on top (golden retriever, tan lab, English bulldog, French bulldog), and two of them turn their hoods to each other and laugh. 2–4s: the camera swings right to the white display table stacked high with folded dog onesies, and a woman's hand reaches into frame and lifts the top golden retriever onesie off the stack by its hood, the feathered ears flopping as it comes up toward the lens. TAIL [store chatter, hangers clinking, the checkout beeping in the distance, soft plush rustle].
+
+---
+## RJ notes, round 2 (Dec 18)
+- **The onesie is a human costume and can never blink.** Every prompt now includes this STATIC HOOD line: "The hood is a stuffed plush costume head with fixed sewn-on eyes and a stitched nose and mouth: an inanimate object that never blinks, its eyes never move, its mouth, ears and face never move or change expression, no facial animation of any kind; it only moves as one stuffed object with the wearer's head / the hands holding it." In dog clips, only the real dog blinks.
+- **H1 is a 3-2-1 drop** (onesie-321-drop timeline, 6s): the couple holds folded golden + lab bundles over their faces, says "Three, two, one" once, drops them so they hang from the hoods at chest height (never worn), and a real golden walks in and sniffs the paw feet. Prompt only: no start frame, no motion ref (the frog motion clip belongs to another product line).
+- **No start frames on any hook**, H6 included.
+
+| Clip | Job ID | Status |
+|---|---|---|
+| H1 v1 (no countdown) | f4826804-249a-47db-abd2-86c8844a8bd6 | rejected, not a 321 |
+| H2 v1 | b2196676-9b90-41a2-8aa7-0ef8d7efe6b7 | rejected, hood blinked |
+| H1 v2 (321) | 1b7e80af-be27-428c-9802-50f3c0b353b9 | rendering |
+| H2 v2 (static hood) | f77c2e75-cee3-48ea-a543-25d437353025 | rendering |
