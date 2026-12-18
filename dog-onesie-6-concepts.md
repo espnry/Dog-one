@@ -227,3 +227,8 @@ Vertical 9:16 handheld phone video inside a bright H&M store: white walls, light
 | 3D | Kitchen gag: both on all fours barking at the frenchie, it barks back and zooms | f0997db2-51d2-4641-b47f-f2ac78a5f5da |
 
 **H4 v2** `dd0df4cc-0197-4944-944c-e579cf3996a4`: the FULL onesie comes out of the bag (body, sleeves, legs, paw feet), the hood is held beside the real lab's head with both faces visible, the dog sniffs and tilts its head. (v1 `1d528035` replaced.)
+
+## Round 9 (Dec 18)
+- RJ approved H4 v2 (`dd0df4cc`) as the hook.
+- **H4B mirror follow-up** `bcd3230f-2d76-4e2e-af33-fe8b85c3e1b7` (5s): a 22-year-old in a modern arched full-length mirror, in a styled bedroom with light Christmas touches (small ceramic tree, fairy lights, eucalyptus wreath). She zips to mid-chest and pulls the oversized lab hood on. The real yellow lab on the bed behind her perks up, tilts its head, and thumps its tail.
+- 3D gag: RJ is picking from the 10 gag options (not generated yet).
