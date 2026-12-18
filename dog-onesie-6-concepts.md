@@ -243,3 +243,7 @@ Vertical 9:16 handheld phone video inside a bright H&M store: white walls, light
 | H4B v2 mirror (6s) | de685ef4-6c7e-494a-a113-0e5b4b7ef46d | Zip stops at mid-chest. Dog: ears up/freeze → head tilts → jumps off bed → sniffs feet, whole-body wiggle → play bow + bark → jumps up, licks hood. Replaces bcd3230f. |
 | H5 yoga (5s) | 88e8a5fd-7e69-44bc-b036-a31cbb51ed53 | Downward dog, golden worn correctly (face upside down in the hood). Real golden sniffs the paw feet, tilts its head, confused look at camera. |
 | H6 H&M (5s) | c1d2fb0d-f6d1-4acb-820c-77e79b093ba9 | Prompt only. Queue of girls hugging all 4 onesies, then a hand grabs a golden off the table. |
+
+## Round 11 (Dec 18)
+- **H6 v2** `101a4f68-c934-4cb9-a37a-f0bc717a5638` (4s): queue only, H&M logo visible the whole time, onesies held folded at the waist with faces visible. No pickup scene.
+- **H5 v2** `93c43200-0f1d-40bd-8567-a4fd4f5b38cc` (5s): "POV: You finally match with your dog", candid PupSocks-style iPhone look, English bulldog. She and the real bulldog lie belly-up side by side on the bed in the same pose; the dog wakes, rolls over, sniffs the hood and licks her face.
