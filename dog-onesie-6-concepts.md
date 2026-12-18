@@ -282,3 +282,29 @@ Vertical 9:16 handheld phone video inside a bright H&M store: white walls, light
 | 6 H&M X Dog Moms | 101a4f68 | 4s |
 
 **Next (after RJ's changes):** showcase clips per hook. The clips above are the base set. Add Jellycat-style showcase clips too (girls dancing, posing and doing random tasks in the onesie, dog reacting), fitted to each hook.
+
+## Round 13 (Dec 18): Showcase clips for Videos 1, 4, 6 (Jellycat-style + funny)
+All prompt-only, 5s, Seedance 2.5, iPhone 12 block. The first pass made full mascot heads that covered the faces on 101, 102, 401, 404 and 602. Those were re-rendered with a "FIT, CRITICAL: NOT a mascot costume…" block and a medium shot, which fixed it. Keep that block for all future group or dance clips.
+
+| Clip | Beat | Job ID | Status |
+|---|---|---|---|
+| 1-S1 | Golden + lab couple dancing on the Christmas couch, golden jumps up | fb3ff31a-deb8-4929-a536-1c4e3a844886 | USED (101 `741c9341` mascot faces; 111 `ffa0165c` audio flagged) |
+| 1-S2 | 4-onesie pillow fight, Christmas living room | eecdfcb9-7162-4e5a-bf27-4f9ccd20f928 | USED (102 `43001b41` mascot faces) |
+| 1-S3 | 3 girls' synchronized dance, backyard bistro lights at dusk | 4df5b0dc-50a0-464b-8320-e6f9293e4ec6 | USED |
+| 4-F1 | Coffee with paw mitts, lab paws up at the treat jar | 3062de72-b0a0-40e7-82cb-f27f0c40d703 | USED (401 `2371f4d9` mascot face) |
+| 4-J1 | Bedroom dance, lab jumps down and joins | 778e13d9-e122-4adc-82f9-0576be62c66c | USED |
+| 4-F2 | Vacuuming, lab tugs her plush tail | 5ca15515-4a61-40d7-b914-fee45ec97cec | USED |
+| 4-J2 | Lab + golden girls jump on the bed, lab joins | 41928339-5701-4770-9469-5dea016331b3 | USED (404 `1c8d4a07` mascot faces) |
+| 6-F1 | Drive-thru pup cups, 4 girls lick the whipped cream | 799da2f0-a920-4c6e-8f15-fa016711efb4 | USED |
+| 6-F2 | Runway dog walk, each girl with her matching dog | 92932cef-6d9d-482f-a13f-bef6572916cd | USED (602 `93c0169f` mascot faces, all goldens) |
+| 6-F3 | Couch pile, golden flops onto their laps | af580643-7c35-44f8-ac21-cd6cc7ddf3b9 | USED |
+
+# EDITED VIDEOS v2 (sent to RJ Dec 18)
+| Video | Clips in order | Length |
+|---|---|---|
+| 1 Send this (3-2-1) | cfd57db5 → fb3ff31a → eecdfcb9 → 4df5b0dc | 21s |
+| 2 Groomer | d4823c78 → 64391a9a → d1ce57aa | 16s |
+| 3 Perfect gift | 768c4401 → 8e9b166d → 59b30497 → a8ee79cd | 19s |
+| 4 Every dog mom | dd0df4cc → de685ef4 → 3062de72 → 778e13d9 → 5ca15515 → 41928339 | 30s |
+| 5 POV match | 93c43200 → daafc2c3 → fc1cfb79 → a7a76bb8 → 5b2f8b44 | 21s |
+| 6 H&M X Dog Moms | 101a4f68 → 799da2f0 → 92932cef → af580643 | 19s |
