@@ -232,3 +232,5 @@ Vertical 9:16 handheld phone video inside a bright H&M store: white walls, light
 - RJ approved H4 v2 (`dd0df4cc`) as the hook.
 - **H4B mirror follow-up** `bcd3230f-2d76-4e2e-af33-fe8b85c3e1b7` (5s): a 22-year-old in a modern arched full-length mirror, in a styled bedroom with light Christmas touches (small ceramic tree, fairy lights, eucalyptus wreath). She zips to mid-chest and pulls the oversized lab hood on. The real yellow lab on the bed behind her perks up, tilts its head, and thumps its tail.
 - 3D gag: RJ is picking from the 10 gag options (not generated yet).
+- **3D gag 5 (dog bed stolen)** `a8ee79cd-0dae-45cd-a61f-877e263747b7`: she's curled up in the frenchie's bed, the real frenchie climbs on and sits on her, the boyfriend laughs. Replaces `f0997db2`.
+- H4B mirror `bcd3230f` done.
