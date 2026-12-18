@@ -308,3 +308,9 @@ All prompt-only, 5s, Seedance 2.5, iPhone 12 block. The first pass made full mas
 | 4 Every dog mom | dd0df4cc → de685ef4 → 3062de72 → 778e13d9 → 5ca15515 → 41928339 | 30s |
 | 5 POV match | 93c43200 → daafc2c3 → fc1cfb79 → a7a76bb8 → 5b2f8b44 | 21s |
 | 6 H&M X Dog Moms | 101a4f68 → 799da2f0 → 92932cef → af580643 | 19s |
+
+## Round 14 (Dec 18): H1 redo, bending on the 3-2-1
+RJ asked for the couple to bend as they count.
+- **H1 v7B** `ae2f9098-4c18-47f9-a9ed-bd2a9ba17a51` (USED): they go lower on each count down to a deep squat on "One", pop up on "let's see how it comes out", then drop and hold out by the ears.
+- H1 v7A `1ebda964-f9ae-440d-845f-59dbf893dee4` (alt): knee dips on each count; the bend barely reads (one visible dip).
+- VIDEO 1 v3 = ae2f9098 → fb3ff31a → eecdfcb9 → 4df5b0dc (21s).
