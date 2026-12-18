@@ -260,3 +260,12 @@ Vertical 9:16 handheld phone video inside a bright H&M store: white walls, light
 | 6 | Send this to a dog mom who'd wear this with you, H&M X Dog Moms | All 4 | 101a4f68-c934-4cb9-a37a-f0bc717a5638 |
 
 **Showcase clips already made:** H2: couch `64391a9a`, doorbell→door `d1ce57aa` · H3: from behind `8e9b166d`, chase `59b30497`, gag 5 `a8ee79cd` · H4: mirror `de685ef4`
+
+## Round 12 (Dec 18): Video 5 showcase (source v7 has 6 clips; RJ chose 4 more)
+| Clip | Beat | Job ID |
+|---|---|---|
+| 5A (hook) | Bulldog twins belly-up on the bed | 93c43200-0f1d-40bd-8567-a4fd4f5b38cc |
+| 5B (#6) | Under the desk, dog flops across her plush paws | daafc2c3-338b-4d0e-9d8c-20c8e1a8bf5c |
+| 5C (#7) | Paw inspection, real paw placed on the plush paw | fc1cfb79-2625-4973-acbb-49fcd70fc4c4 |
+| 5D (#9) | Peek-a-boo over the couch, double take, dog jumps on her | a7a76bb8-22bb-4060-9462-ae0b9fbe09a7 |
+| 5E (#8) | POV on the bed, dog rests its chin on her plush paws | 5b2f8b44-25ff-46e7-b445-f82d6d459e6e |
