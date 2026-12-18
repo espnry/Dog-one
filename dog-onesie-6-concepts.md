@@ -321,3 +321,8 @@ RJ corrected the hook (it isn't the groomer).
 - 2B couch/phone `64391a9a` kept.
 - **2C+D v2** `2ad3c644-d9ce-4e04-8112-f176b3fdb6c9` (8s): doorbell, she and the bulldog race down the hall, she stumbles and catches herself on the wall, opens the door to her husband (navy puffer, duffel bag), hug, the bulldog jumps up on his legs.
 - VIDEO 2 v2 = 125ea12b → 64391a9a → 2ad3c644 (16s), file VIDEO2_waiting_for_husband.mp4.
+
+## Round 16 (Dec 18): H1 3-2-1, small natural bob on each number
+- **H1 v8A** `93d27cb1-a9fe-4a06-b3c5-fb44926f2a24` (USED): three small knee bobs, one on each of "Three", "Two" and "One" (measured: the bundle dips at about 0.5s, 1.4s and 2.2s), then the drop and hold out by the ears. The bundle sits at chest height with faces visible during the count.
+- H1 v8B `02f15f76-301b-4633-b7d5-f004dbf52ad3` (alt): the bobs are barely visible.
+- VIDEO 1 v4 = 93d27cb1 → fb3ff31a → eecdfcb9 → 4df5b0dc.
