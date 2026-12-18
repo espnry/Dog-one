@@ -269,3 +269,16 @@ Vertical 9:16 handheld phone video inside a bright H&M store: white walls, light
 | 5C (#7) | Paw inspection, real paw placed on the plush paw | fc1cfb79-2625-4973-acbb-49fcd70fc4c4 |
 | 5D (#9) | Peek-a-boo over the couch, double take, dog jumps on her | a7a76bb8-22bb-4060-9462-ae0b9fbe09a7 |
 | 5E (#8) | POV on the bed, dog rests its chin on her plush paws | 5b2f8b44-25ff-46e7-b445-f82d6d459e6e |
+
+---
+# EDITED VIDEOS v1 (sent to RJ Dec 18, waiting on his changes)
+| Video | Clips in order | Length |
+|---|---|---|
+| 1 Send this (3-2-1) | cfd57db5 | 6s |
+| 2 Groomer | d4823c78 → 64391a9a → d1ce57aa | 16s |
+| 3 Perfect gift | 768c4401 → 8e9b166d → 59b30497 → a8ee79cd | 19s |
+| 4 Every dog mom | dd0df4cc → de685ef4 | 10s |
+| 5 POV match | 93c43200 → daafc2c3 → fc1cfb79 → a7a76bb8 → 5b2f8b44 | 21s |
+| 6 H&M X Dog Moms | 101a4f68 | 4s |
+
+**Next (after RJ's changes):** showcase clips per hook. The clips above are the base set. Add Jellycat-style showcase clips too (girls dancing, posing and doing random tasks in the onesie, dog reacting), fitted to each hook.
