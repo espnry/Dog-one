@@ -212,3 +212,7 @@ Vertical 9:16 handheld phone video inside a bright H&M store: white walls, light
 - H1 v5 `270c6e78` rejected: hood wasn't visible during the countdown, and it ended up worn after the drop.
 - **H1 v6** `cfd57db5-8f38-471a-adfa-71ba8ff7692c`: the hood is folded as the FRONT of the bundle, dog face toward camera from 0s. After the drop it's held by the ears at belly height with arms out, like a shirt on a hanger. No real dog. Christmas living room, realism block, no start frame.
 - **H2 is now 3 clips**: 2A window · 2B couch/phone · **2C+D merged** `d1ce57aa-6ad0-4ac5-9efe-fe1dd4dec82d` (8s: doorbell → run → open door → groomed bulldog → hug). Old 2C `ca616f95` and 2D `8d8f4a81` are replaced.
+
+## Round 7 (Dec 18)
+- **H3** `768c4401-84b7-4630-8b9b-b250ba59b1b5` (5s): the boyfriend pulls the oversized French bulldog hood up onto her head from behind. It sits on top like a giant hat with her face visible. She turns to camera laughing, and the real frenchie on the sofa sits up and tilts its head. Brick-wall city apartment with a Christmas tree.
+- **H4** `1d528035-18f4-410f-89d1-3f2ad54b8a84` (4s): POV unwrap on the couch, lab onesie out of a zip bag, hood held next to the real yellow lab's face, the dog sniffs and tilts its head. Christmas living room.
