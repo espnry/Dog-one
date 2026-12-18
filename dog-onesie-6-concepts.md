@@ -190,3 +190,9 @@ Vertical 9:16 handheld phone video inside a bright H&M store: white walls, light
 | H2 v2 | f77c2e75-cee3-48ea-a543-25d437353025 | rejected: wrong fit |
 | H1 v3 (321, oversized hoods, realism) | 8484ef11-20f4-45f1-b613-5f4fdbd88dfa | rendering |
 | H2 v3 (worn correctly, realism) | aeaef716-feb6-4fdb-91de-e3f5a6d5818c | rendering |
+
+## Round 4 (Dec 18)
+- H1 line: "Three, two, one, let's see how it comes out" (said once, together).
+- H1 drop copies source v1 (2.8–4.5s): the rolled log is held at the face, the top edge tips forward so the hood face shows, the roll unrolls straight down to the floor with the legs swinging out, and the hood stays held in front of the face, so each person becomes a life-size standing dog with only their socks showing.
+- H1 v4: `92645569-7bf8-4aa9-b1b1-b342e5b0cd53` (6s, 720p)
+- H2: waiting on RJ's instructions.
