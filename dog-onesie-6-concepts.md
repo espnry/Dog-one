@@ -207,3 +207,8 @@ Vertical 9:16 handheld phone video inside a bright H&M store: white walls, light
 | 2B | On the couch on her phone, sad, drops the phone and sighs | 64391a9a-6457-40ac-86e8-a48ce90e19e0 |
 | 2C | Doorbell rings, she lights up and runs to the door | ca616f95-b1e8-4b21-8011-2d483ec97afd |
 | 2D | Opens the door: the freshly groomed bulldog in a bandana with the groomer, dog runs into her arms | 8d8f4a81-d69e-4b18-bf12-66d3c4004d30 |
+
+## Round 6 (Dec 18)
+- H1 v5 `270c6e78` rejected: hood wasn't visible during the countdown, and it ended up worn after the drop.
+- **H1 v6** `cfd57db5-8f38-471a-adfa-71ba8ff7692c`: the hood is folded as the FRONT of the bundle, dog face toward camera from 0s. After the drop it's held by the ears at belly height with arms out, like a shirt on a hanger. No real dog. Christmas living room, realism block, no start frame.
+- **H2 is now 3 clips**: 2A window · 2B couch/phone · **2C+D merged** `d1ce57aa-6ad0-4ac5-9efe-fe1dd4dec82d` (8s: doorbell → run → open door → groomed bulldog → hug). Old 2C `ca616f95` and 2D `8d8f4a81` are replaced.
