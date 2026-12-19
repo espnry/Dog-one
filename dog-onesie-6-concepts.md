@@ -450,3 +450,9 @@ Reference: a PupSocks "Dog moms, RUN" video (upload `040cff49`): a lab gnaws on 
 - The dog playfully bites, mouths, chews and tugs all over the onesie, ESPECIALLY the head (ears, muzzle, cheeks) and the tail; also the paw feet and mitts.
 - Gentle play-biting, not aggression: tail wagging, play bows, wiggling, little growls.
 - Prompt line to use: "The real [breed] playfully bites and mouths all over the onesie: gnaws on the hood's floppy ears and muzzle, grabs the plush tail in his mouth and tugs it, chews on the paw feet; gentle play-biting with a wagging tail and playful growls, never aggressive."
+
+## Day 2 hook redos (Dec 19)
+- **H4 v2:** mailer printed with cartoon English bulldog faces; cut open and the full onesie unfolded. `59425007`
+- **H5 v2:** four dog moms count 3-2-1 with a bounce on each number. A real golden, Frenchie, English bulldog and lab sit and watch; the blanket drops to reveal four folded matching onesies, and the dogs rush to the table. `baaddea4`
+- **Two-girl unboxing:** the lab and English bulldog onesies come out of gift boxes while the matching real dogs sniff them. `827c5140`
+  - Made before the biting rule was locked, so the dogs only sniff here.
