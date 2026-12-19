@@ -358,3 +358,16 @@ Reference: 3-2-1 drop hook (0–4.8s), then 4 showcase beats: living-room chaos 
 | Bed jump | 34162e15-ae12-4331-9a24-7a1b2ccd0e20 | Hoods up, faces visible; frenchie girl sits, real frenchie climbs on her. Rejected: eef304e3 (mascot), 9b5ac4cd (hoods down), cda459a7 (audio flagged) |
 | Crawl bark | be53075c-7978-4c81-8dea-38b9ec862947 | English bulldog girl barks at the lens, real bulldog beside her, friends lean in. Alt: f08d9df8. Rejected: 200e8d18 (mascot) |
 - Put on VIDEO 1 (same 3-2-1 format): v5 = 93d27cb1 → 624d5af0 → 17303aad → 34162e15 → be53075c (22s). Previous showcase (fb3ff31a, eecdfcb9, 4df5b0dc) kept as VIDEO1_send_this_321_prev_showcase.mp4.
+
+## Round 22 (Dec 19): Competitor reference, 1M views (upload ef0c9e32, @onepawsie.usa, "Every dog mom NEEDS to see this…")
+Shot map (18s):
+- 0–3.2s POV on the couch: hands tear open the clear bag and pull out the golden hood face. A real golden on the couch behind watches. Christmas tree and fireplace in the background.
+- 3.2–4.5s entryway: an arm from the side holds the whole onesie up by the hood like a hanger. A real golden sits beside it and looks up at it.
+- 4.5–6.75s same spot, worn: the person stands and turns to show the back and tail, arms out. The dog sits and watches, head following.
+- 6.75–8.75s close-up: the person faces the camera and raises both paw mitts (pads showing). The real dog's nose pokes in at the bottom of frame, sniffing.
+- 8.75–9.5s hallway: the person drops onto all fours, the dog sits looking.
+- 9.5–14.1s low camera on the floor: play. The dog sniffs and mouths the hood face, play bows, they wrestle.
+- 14.1–16s the person runs on all fours down the hallway toward the tree with the dog chasing. Then the IG end card.
+**Product look in this comp:** a realistic golden puppy head that covers the WEARER'S WHOLE FACE (no human face visible). The person reads as a giant dog: paw-pad mitts, cream belly, tail, plush paw feet.
+**Dog reaction style:** calm, real curiosity first (sitting, staring, head following, sniffing), then play (play bow, mouthing the ears, wrestling, chasing). Not cartoon-crazy. The PERSON acts like a dog: on all fours, crawling, running on all fours.
+**Conflict:** this contradicts the locked Jellycat face-visible fit (Round 3). Waiting on RJ to say which fit to use going forward.
