@@ -435,3 +435,9 @@ RJ went back to the first D2-2 cut and asked for three changes. The real dog mus
 - **2C feet POV redo (bigger reaction):** two versions sent as clips only, not edited into the video.
   - A `e4a74df2`: the golden's head pops up, then he jumps into her lap.
   - B `92346f83`: the golden sits, does a double take, then charges and jumps up.
+
+## Day 2 hooks: concepts 3, 4, 5 (Dec 19)
+RJ is low on credits (~600), so each concept got one locked hook clip (about 91 credits total). No showcase clips yet.
+- **H3 "POV: you're matching with your dog"** (lab master): she holds downward dog on a yoga mat in a Christmas living room while a real yellow lab sniffs her and play bows beside her. `dcae40ca`
+- **H4 "Every dog mom NEEDS this"** (English bulldog master): overhead, a kraft mailer is cut open and the full onesie is pulled out and unfolded. `d24e2efb`
+- **H5 "DO NOT show this to a dog mom"** (Frenchie master, 5s): four dog moms count 3-2-1 with a bounce on each number, drop a brown blanket to reveal their friend in the Frenchie onesie, and a real Frenchie runs to her. `d4445d44`
