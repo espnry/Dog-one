@@ -326,3 +326,9 @@ RJ corrected the hook (it isn't the groomer).
 - **H1 v8A** `93d27cb1-a9fe-4a06-b3c5-fb44926f2a24` (USED): three small knee bobs, one on each of "Three", "Two" and "One" (measured: the bundle dips at about 0.5s, 1.4s and 2.2s), then the drop and hold out by the ears. The bundle sits at chest height with faces visible during the count.
 - H1 v8B `02f15f76-301b-4633-b7d5-f004dbf52ad3` (alt): the bobs are barely visible.
 - VIDEO 1 v4 = 93d27cb1 → fb3ff31a → eecdfcb9 → 4df5b0dc.
+
+## Round 17 (Dec 19): H4B mirror zip-up, dog goes crazy
+RJ wanted the dog to go crazier once the hood is on.
+- **H4B v3B** `47c7576c-4b9f-4de6-a722-e36dfb0de837` (USED): the dog bounces on the bed barking, does zoomies around her, then jumps up on her over and over. It has the most motion of all takes (2.2x the old v2).
+- Alts: v3A `8b91639f` (leaps off the bed, jumps and spins), v4A `557092f5`, v4B `13b8bf99`. The v4 takes added the "FIT, CRITICAL" block, but the mirror selfie still renders the hood over her face, same as the approved v2 `de685ef4`.
+- VIDEO 4 v3 = dd0df4cc → 47c7576c → 3062de72 → 778e13d9 → 5ca15515 → 41928339.
