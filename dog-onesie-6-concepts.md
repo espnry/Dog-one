@@ -463,3 +463,6 @@ Nine showcase clips with the biting reaction. Each cut was trimmed to its most a
 - **V3 (11.5s):** H3 v1 0–3.5; tree wrestle, lab in a sweater `a50a3eae` 0–3.8; couch POV paw gnaw `898303d4` 1.8–3.5; tail-tug slide `f4afaadc` 0–2.5.
 - **V4 (11.4s):** H4 v2 0–3.6; zip-up ambush, bulldog jumps at the hood `cda81d9a` 0.4–4.0; bed paw bite POV `b4d671e3` 1.8–3.8; tail tug-of-war `7f5a87b5` 0–2.2.
 - **V5 (14.4s):** H5 v2 3-2-1 0.3–4.5; two-girl unboxing 1.8–4.3; two-golden pile-on `be9de588` 1.5–3.8; Frenchie doorway greeting with hood biting `28168a93` 0.2–2.8; lab couch tackle `a006757e` 0.3–3.0.
+- **V4 re-cut (13.0s):** the bed POV and tug-of-war clips were replaced, and the wearer now behaves like a human (RJ note).
+  - Order: H4 v2 0–3.6, zip-up ambush 0.4–4.0, doorway with shopping bags (bulldog jumps and bites the hood) `51031ddc` 0.3–3.0, sitting by the tree placing a present (bulldog pounces and bites the hood) `a375f9e8` 0.9–4.0.
+  - New rule: in showcase clips, the wearer acts like a normal human (upright, using her hands), not like a dog.
