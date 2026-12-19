@@ -441,3 +441,6 @@ RJ is low on credits (~600), so each concept got one locked hook clip (about 91 
 - **H3 "POV: you're matching with your dog"** (lab master): she holds downward dog on a yoga mat in a Christmas living room while a real yellow lab sniffs her and play bows beside her. `dcae40ca`
 - **H4 "Every dog mom NEEDS this"** (English bulldog master): overhead, a kraft mailer is cut open and the full onesie is pulled out and unfolded. `d24e2efb`
 - **H5 "DO NOT show this to a dog mom"** (Frenchie master, 5s): four dog moms count 3-2-1 with a bounce on each number, drop a brown blanket to reveal their friend in the Frenchie onesie, and a real Frenchie runs to her. `d4445d44`
+- **Golden zip-up clip** (RJ request): the hood is already on; she zips from her open chest to the top, pats the head, and a real golden pops up. `a268d1b3`
+- **H3 v2:** remade to match the source angle exactly. The phone sits low on the mat, her paw feet fill the left foreground, her upside-down lab head hangs at the top, and the real lab walks under her and sniffs the hood. `0036bbed`
+  - Flaw: the upside-down hood mostly shows its ears and the top of the head; the hood's face is barely readable.
