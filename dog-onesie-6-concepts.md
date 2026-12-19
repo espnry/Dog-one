@@ -404,3 +404,23 @@ All 18 clips rendered and were checked on contact sheets. Each video was cut to 
   - 2B and 2E show bare human feet late in the clip, so they are trimmed early to cut them out.
 - **D2-6 "ZARA X DOG MOMS" (12.7s):** 6A 0.5–4.0 (the ZARA x DOG MOMS sign is visible), 6B 0–1.5, 6C 1.0–4.0, 6D 0–1.5, 6E 0.8–4.0 (end card).
 - No hook text or sounds were added; RJ adds them in-app.
+
+## Day 2 fixes, round 1 (Dec 19)
+RJ's notes: show the full onesie in the concept 1 opening; in concept 1, have the owner in the suit chased by the dog; redo the concept 1 lick scene so the owner is wearing the onesie; redo all concept 2 showcase clips (same count, full onesie, the dog reacting to the head); concept 6 hook crowd should be dog moms with only a few dogs; no WOOF end card (RJ adds it).
+- **D2-1:**
+  - 1A mailer → full onesie unfolded: `c9a2cf1a`
+  - 1B vacuum bag → full onesie held up: `6dcfbeee`
+  - 1C owner in the Frenchie suit chased down the hall by the Frenchie: `3a018e0d`
+  - 1E Frenchie sniffs and licks the worn hood: `219e7c5d`
+  - 1D and 1F kept.
+  - Trims: 1A 1.2–4.0, 1B 1.5–3.7, 1C 1.5–4.0, 1D 1.0–3.0, 1E 0.5–2.5, 1F 0.7–2.7. Total 13.5s.
+- **D2-2:** 2A hook kept. New showcase clips:
+  - 2B zip up, hood on, golden head tilts: `167baca3` (trimmed from 2.2s so the face isn't seen before the hood is on)
+  - 2C nose to nose: `20265c5a`
+  - 2D crawling toward the golden and Frenchie at the tree: `c14ab512`
+  - 2E golden tugs the ear and wrestles: `434c29fd`
+  - 2F bowl, Frenchie sniffs the hood: `88f72a2e`
+  - 2G bed, Frenchie licks the hood and snuggles: `ee98ae4c`
+  - Total 13.6s.
+- **D2-6:** 6A redone with a dog-mom crowd (totes, a few small dogs, no onesies in the crowd): `ccc60ebe`. Rest kept. Total 12.7s.
+- The end card is now opt-in in the stitch script (`ENDCARD=1`).
