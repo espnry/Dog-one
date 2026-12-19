@@ -466,3 +466,4 @@ Nine showcase clips with the biting reaction. Each cut was trimmed to its most a
 - **V4 re-cut (13.0s):** the bed POV and tug-of-war clips were replaced, and the wearer now behaves like a human (RJ note).
   - Order: H4 v2 0–3.6, zip-up ambush 0.4–4.0, doorway with shopping bags (bulldog jumps and bites the hood) `51031ddc` 0.3–3.0, sitting by the tree placing a present (bulldog pounces and bites the hood) `a375f9e8` 0.9–4.0.
   - New rule: in showcase clips, the wearer acts like a normal human (upright, using her hands), not like a dog.
+- **Two-girl Frenchie unboxing** (the same prompt as the lab/bulldog one): a brunette in a cream sweater and jeans and a blonde in a red sweater and leggings, with a black Frenchie and a fawn Frenchie that jump up and bite at the onesies. `dafdba10`
