@@ -379,3 +379,19 @@ This replaces the Round 3 Jellycat face-visible fit for ALL clips going forward.
 **Dog reactions (from the 1M comp):** start with natural curiosity (sit and stare, head follows, head tilt, sniff), then build to play (play bow, mouthing the ears, wrestling, chasing). The person acts like a dog: on all fours, crawling, running on all fours.
 Kept: no start frames or stills, the static hood line, the iPhone 12 realism block, the real dog line, no plain backgrounds.
 Next: RJ is sending a new concept sheet.
+
+---
+# DAY 2 (Dec 19): new concept sheet. Full-face fit. End card "Comment "WOOF" if you want one". Making 1, 2, 6 first.
+Refs: R1 9401aeb7 (getmypetplush Frenchie) · R2 937dda12 (pupsocks Dog moms RUN) · R3 86b5472f (pupsocks POV match) · R4 91534444 (getmypetplush cat mom) · R5 e68e2ce6 (frenchie.kicks 321) · R6 f037ed7a (Nike X Nurse store)
+
+## D2-1 "DON'T show this to a French bulldog mom" (R1, 22s → cap 13s)
+Source: overhead mailer cut open (0–3.7) → vacuum bag pulled off the plush on the couch (3.7–5.7) → low hallway, the real Frenchie runs out of the doorway (5.7–8.1) → high angle couch, the Frenchie hops up next to the plush (8.1–13.1) → close-up of both side by side (13.1–15.9) → she hugs them (15.9–18.2).
+Ours (French bulldog master): 1A mailer cut `05df2788` · 1B vacuum bag puff `95117b26` · 1C Frenchie runs down the hall `55ba9ca4` · 1D she lies like a dog on the couch, the Frenchie lies beside her `742f7fcb` · 1E two Frenchie faces side by side, the dog licks the hood nose `9ef33937` · 1F she hugs the real Frenchie `506446e4`
+
+## D2-2 "Dog moms, RUN" (R2, 13.8s)
+Source: POV grabbing paw socks off a pegboard (0–1.6) → pulling a sock on (1.6–2.5) → POV, the lab chews her sock toes (2.5–3.9) → at the tree, a lab + Frenchie stare at her feet (3.9–5.7) → POV looking down at her legs (5.7–8.3) → kitchen, the Frenchie at its bowls (8.3–9.8) → POV on the bed, the Frenchie between her feet (9.8–11.6).
+Ours (golden master): 2A store pegboard grab `176b725e` · 2B leg into the paw foot `b9007f51` · 2C POV, the golden's chin on her paw feet `6d4566d8` · 2D at the tree, golden + Frenchie stare, play bow `87ddced7` · 2E POV down at her paws, happy dance `05945011` · 2F she eats from the bowl on all fours, the Frenchie checks her `370f1450` · 2G POV on the bed, the Frenchie licks between her paw feet `80b68630`
+
+## D2-6 "ZARA X DOG MOMS" (R6, 18.9s → cap 13s)
+Source: mall atrium crowd of nurses, pan to the "Nike X Nurse" pop-up with an ambulance (0–6.8) → window mannequin in scrubs plus boxes (6.8–8.3) → gloved hands untie the gift box (8.3–9.9) → open box, tissue, shoes (9.9–11.1) → shoe held up to the camera (11.1–14.8) → worn, walking on a rug (14.8+).
+Ours (golden + Frenchie): 6A mall crowd of dog moms, pan to the "ZARA X DOG MOMS" pop-up with a giant red doghouse `e9aea9fd` · 6B window mannequin in the full golden onesie, ZARA boxes `0d130507` · 6C ZARA gift box untie → lid → tissue → golden head `843fcca0` · 6D golden head held up to the camera `62d3c916` · 6E worn, walking on the rug, a real golden play bows, she drops to all fours `1f37e4c0`
