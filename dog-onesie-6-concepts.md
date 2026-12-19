@@ -457,3 +457,9 @@ Reference: a PupSocks "Dog moms, RUN" video (upload `040cff49`): a lab gnaws on 
 - **Two-girl unboxing:** the lab and English bulldog onesies come out of gift boxes while the matching real dogs sniff them. `827c5140`
   - Made before the biting rule was locked, so the dogs only sniff here.
 - **V3 hook:** RJ picked H3 v1 (`dcae40ca`, the full downward dog) over v2.
+
+## Day 2 showcase clips + edits, videos 3–5 (Dec 19)
+Nine showcase clips with the biting reaction. Each cut was trimmed to its most active window (measured per half-second of motion) so there's no dead space. No end card.
+- **V3 (11.5s):** H3 v1 0–3.5; tree wrestle, lab in a sweater `a50a3eae` 0–3.8; couch POV paw gnaw `898303d4` 1.8–3.5; tail-tug slide `f4afaadc` 0–2.5.
+- **V4 (11.4s):** H4 v2 0–3.6; zip-up ambush, bulldog jumps at the hood `cda81d9a` 0.4–4.0; bed paw bite POV `b4d671e3` 1.8–3.8; tail tug-of-war `7f5a87b5` 0–2.2.
+- **V5 (14.4s):** H5 v2 3-2-1 0.3–4.5; two-girl unboxing 1.8–4.3; two-golden pile-on `be9de588` 1.5–3.8; Frenchie doorway greeting with hood biting `28168a93` 0.2–2.8; lab couch tackle `a006757e` 0.3–3.0.
