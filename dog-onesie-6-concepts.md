@@ -424,3 +424,11 @@ RJ's notes: show the full onesie in the concept 1 opening; in concept 1, have th
   - Total 13.6s.
 - **D2-6:** 6A redone with a dog-mom crowd (totes, a few small dogs, no onesies in the crowd): `ccc60ebe`. Rest kept. Total 12.7s.
 - The end card is now opt-in in the stitch script (`ENDCARD=1`).
+
+## Day 2 fixes, round 2 (Dec 19): D2-2
+RJ went back to the first D2-2 cut and asked for three changes. The real dog must always be the same breed as the onesie being worn.
+- **2E paws POV:** same shot, with the real golden jumping up on her: `b29fe5b8`. Trim 0.5–2.5.
+- **2F:** she eats cereal at the kitchen table in the onesie while the real golden eats from a bowl on the floor and rests his chin on her leg: `1316e4bf`. Trim 1.0–3.0.
+- **2G bed POV:** the real golden licks her plush paw feet: `0eac9e07`. Trim 1.5–3.5.
+- The rest is the original cut: 2A 1.5–3.0, 2B 0–2.2, 2C 1.5–3.5, 2D 0.5–2.5. Total 13.7s, no end card.
+- Round 1's showcase redo of D2-2 is dropped; that file is kept as `DAY2_V2_dog_moms_run_prev_fix1.mp4`.
