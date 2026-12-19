@@ -332,3 +332,6 @@ RJ wanted the dog to go crazier once the hood is on.
 - **H4B v3B** `47c7576c-4b9f-4de6-a722-e36dfb0de837` (USED): the dog bounces on the bed barking, does zoomies around her, then jumps up on her over and over. It has the most motion of all takes (2.2x the old v2).
 - Alts: v3A `8b91639f` (leaps off the bed, jumps and spins), v4A `557092f5`, v4B `13b8bf99`. The v4 takes added the "FIT, CRITICAL" block, but the mirror selfie still renders the hood over her face, same as the approved v2 `de685ef4`.
 - VIDEO 4 v3 = dd0df4cc → 47c7576c → 3062de72 → 778e13d9 → 5ca15515 → 41928339.
+
+## Round 18 (Dec 19): Video 4 trimmed to 20s
+Unwrap dd0df4cc (full 4s) → mirror 47c7576c (full 6s) → then 2.5s each from 2.5–5.0s, the dog-reaction half of every showcase clip: 3062de72 coffee (dog paws up at the jar), 778e13d9 dance (lab joins), 5ca15515 vacuum (dog has her tail), 41928339 bed (lab leaps in). Total 20.1s.
