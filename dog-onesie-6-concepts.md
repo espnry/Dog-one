@@ -348,3 +348,13 @@ RJ wanted the showcase clips more Jellycat-style (dancing). Kept the Starbucks o
 - **6-J2 bedroom TikTok dance** `21263fe9-fd6b-4a2e-9450-5afba128fa08` (USED): 3 girls (golden, English bulldog, French bulldog) synced dance, faces visible, they break laughing, a golden jumps up at the end. Hoods render smaller than the masters.
 - Rejected: `addfabdc` (mascot faces). Alt: `68138996` (faces visible, calmer).
 - VIDEO 6 v4 = 101a4f68 → 3e1c2778 → e2bbed1d → 21263fe9.
+
+## Round 21 (Dec 19): Remake of the Jellycat reference showcase (upload 6256062b, "Send this to a Jellycat mom…")
+Reference: 3-2-1 drop hook (0–4.8s), then 4 showcase beats: living-room chaos spin → group dancing on a sectional in front of a fairy-light curtain → 3 jumping on a bed in front of a fairy-light curtain → close-up of one crawling at the camera roaring. Remade with RJ's onesies plus real dogs:
+| Beat | Job ID | Notes |
+|---|---|---|
+| Living room chaos | 624d5af0-df48-47b3-b33b-7af2d77c84ae | 4 onesies circling the coffee table, golden + frenchie zoomies |
+| Sectional dance | 17303aad-be28-468f-a0f3-0aca8214e405 | 6 girls, fairy-light wall, candles, golden + English bulldog on the couch |
+| Bed jump | 34162e15-ae12-4331-9a24-7a1b2ccd0e20 | Hoods up, faces visible; frenchie girl sits, real frenchie climbs on her. Rejected: eef304e3 (mascot), 9b5ac4cd (hoods down), cda459a7 (audio flagged) |
+| Crawl bark | be53075c-7978-4c81-8dea-38b9ec862947 | English bulldog girl barks at the lens, real bulldog beside her, friends lean in. Alt: f08d9df8. Rejected: 200e8d18 (mascot) |
+- Put on VIDEO 1 (same 3-2-1 format): v5 = 93d27cb1 → 624d5af0 → 17303aad → 34162e15 → be53075c (22s). Previous showcase (fb3ff31a, eecdfcb9, 4df5b0dc) kept as VIDEO1_send_this_321_prev_showcase.mp4.
