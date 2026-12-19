@@ -456,3 +456,4 @@ Reference: a PupSocks "Dog moms, RUN" video (upload `040cff49`): a lab gnaws on 
 - **H5 v2:** four dog moms count 3-2-1 with a bounce on each number. A real golden, Frenchie, English bulldog and lab sit and watch; the blanket drops to reveal four folded matching onesies, and the dogs rush to the table. `baaddea4`
 - **Two-girl unboxing:** the lab and English bulldog onesies come out of gift boxes while the matching real dogs sniff them. `827c5140`
   - Made before the biting rule was locked, so the dogs only sniff here.
+- **V3 hook:** RJ picked H3 v1 (`dcae40ca`, the full downward dog) over v2.
