@@ -179,6 +179,7 @@ Vertical 9:16 handheld phone video inside a bright H&M store: white walls, light
 
 ---
 ## RJ notes, round 3 (Dec 18). LOCKED
+> **SUPERSEDED Dec 19 (Round 23): the HOW IT'S WORN rule below is replaced by the FULL-FACE fit. See Round 23.**
 - **No stills or start frames of any kind.** Videos are prompt-only, with the 4 masters as image_references. (Worn-fit still 0e1627e9 rejected: quality not RJ's realism.)
 - **HOW IT'S WORN** (every worn clip): the hood is a huge oversized stuffed dog head, about twice the size of her head, sitting on top of her head like a giant plush hat. The dog's face and ears sit on the crown, facing forward above her forehead. Her own face is fully uncovered inside the hood opening, with hair showing at the sides. The zipper is open to mid-chest, so the collar is loose and a tee shows underneath. The body is loose and oversized. (Jellycat-style hood.)
 - **STATIC HOOD**: an inanimate stuffed object with fixed sewn-on eyes and a stitched nose and mouth. It never blinks and its face never moves.
@@ -371,3 +372,10 @@ Shot map (18s):
 **Product look in this comp:** a realistic golden puppy head that covers the WEARER'S WHOLE FACE (no human face visible). The person reads as a giant dog: paw-pad mitts, cream belly, tail, plush paw feet.
 **Dog reaction style:** calm, real curiosity first (sitting, staring, head following, sniffing), then play (play bow, mouthing the ears, wrestling, chasing). Not cartoon-crazy. The PERSON acts like a dog: on all fours, crawling, running on all fours.
 **Conflict:** this contradicts the locked Jellycat face-visible fit (Round 3). Waiting on RJ to say which fit to use going forward.
+
+## Round 23 (Dec 19): NEW LOCKED FIT, full-face realistic dog head (RJ: "use the full-face realistic dog head from now")
+This replaces the Round 3 Jellycat face-visible fit for ALL clips going forward.
+**FIT block (use in every worn clip):** "The hood is a realistic full dog head that covers the wearer's entire head and face, so no human face is visible: the person looks like a giant real dog standing or crawling. The realistic [breed] face with its eyes, black nose, muzzle and ears sits exactly where the wearer's face is. The onesie is fully zipped, a full-size adult onesie with paw-pad mitts, cream belly panel, tail and plush paw feet. The hood is an inanimate stuffed object with fixed sewn-on eyes and a stitched nose and mouth: it never blinks, its face never moves or changes expression."
+**Dog reactions (from the 1M comp):** start with natural curiosity (sit and stare, head follows, head tilt, sniff), then build to play (play bow, mouthing the ears, wrestling, chasing). The person acts like a dog: on all fours, crawling, running on all fours.
+Kept: no start frames or stills, the static hood line, the iPhone 12 realism block, the real dog line, no plain backgrounds.
+Next: RJ is sending a new concept sheet.
