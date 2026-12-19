@@ -432,3 +432,6 @@ RJ went back to the first D2-2 cut and asked for three changes. The real dog mus
 - **2G bed POV:** the real golden licks her plush paw feet: `0eac9e07`. Trim 1.5–3.5.
 - The rest is the original cut: 2A 1.5–3.0, 2B 0–2.2, 2C 1.5–3.5, 2D 0.5–2.5. Total 13.7s, no end card.
 - Round 1's showcase redo of D2-2 is dropped; that file is kept as `DAY2_V2_dog_moms_run_prev_fix1.mp4`.
+- **2C feet POV redo (bigger reaction):** two versions sent as clips only, not edited into the video.
+  - A `e4a74df2`: the golden's head pops up, then he jumps into her lap.
+  - B `92346f83`: the golden sits, does a double take, then charges and jumps up.
