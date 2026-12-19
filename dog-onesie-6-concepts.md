@@ -444,3 +444,9 @@ RJ is low on credits (~600), so each concept got one locked hook clip (about 91 
 - **Golden zip-up clip** (RJ request): the hood is already on; she zips from her open chest to the top, pats the head, and a real golden pops up. `a268d1b3`
 - **H3 v2:** remade to match the source angle exactly. The phone sits low on the mat, her paw feet fill the left foreground, her upside-down lab head hangs at the top, and the real lab walks under her and sniffs the hood. `0036bbed`
   - Flaw: the upside-down hood mostly shows its ears and the top of the head; the hood's face is barely readable.
+
+## LOCKED DOG REACTION (Dec 19, RJ): playful biting all over the onesie
+Reference: a PupSocks "Dog moms, RUN" video (upload `040cff49`): a lab gnaws on the paw sock, and a lab in a pink sweater play-bites at the feet. From now on, every real-dog reaction to the onesie looks like this.
+- The dog playfully bites, mouths, chews and tugs all over the onesie, ESPECIALLY the head (ears, muzzle, cheeks) and the tail; also the paw feet and mitts.
+- Gentle play-biting, not aggression: tail wagging, play bows, wiggling, little growls.
+- Prompt line to use: "The real [breed] playfully bites and mouths all over the onesie: gnaws on the hood's floppy ears and muzzle, grabs the plush tail in his mouth and tugs it, chews on the paw feet; gentle play-biting with a wagging tail and playful growls, never aggressive."
