@@ -335,3 +335,9 @@ RJ wanted the dog to go crazier once the hood is on.
 
 ## Round 18 (Dec 19): Video 4 trimmed to 20s
 Unwrap dd0df4cc (full 4s) → mirror 47c7576c (full 6s) → then 2.5s each from 2.5–5.0s, the dog-reaction half of every showcase clip: 3062de72 coffee (dog paws up at the jar), 778e13d9 dance (lab joins), 5ca15515 vacuum (dog has her tail), 41928339 bed (lab leaps in). Total 20.1s.
+
+## Round 19 (Dec 19): Video 6 showcase redo
+- **6-S1 Starbucks** `3e1c2778-7a29-4c68-8b37-0a795d5551b1` (opener): Starbucks drive-thru with the siren logo on the building, a real golden in the DRIVER'S seat with paws on the window, the girl in the golden onesie in the passenger seat with a pup cup; both lick it, then both look at the camera.
+- **6-S2 Walk** `66b2146c-8363-4794-a576-ec85d4c8f73a`: 3 girls (golden, English bulldog, French bulldog) each walking her matching real dog.
+- **6-S3 House** `3c8a37f3-459f-4e87-9da5-97f7fd4889c1`: kitchen floor, the 3 girls beg with paws up next to their matching dogs, the dogs get the treats, the girls crack up.
+- VIDEO 6 v3 = 101a4f68 → 3e1c2778 → 66b2146c → 3c8a37f3 (19s). Replaces 799da2f0 / 92932cef / af580643.
