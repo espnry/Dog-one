@@ -341,3 +341,10 @@ Unwrap dd0df4cc (full 4s) → mirror 47c7576c (full 6s) → then 2.5s each from 
 - **6-S2 Walk** `66b2146c-8363-4794-a576-ec85d4c8f73a`: 3 girls (golden, English bulldog, French bulldog) each walking her matching real dog.
 - **6-S3 House** `3c8a37f3-459f-4e87-9da5-97f7fd4889c1`: kitchen floor, the 3 girls beg with paws up next to their matching dogs, the dogs get the treats, the girls crack up.
 - VIDEO 6 v3 = 101a4f68 → 3e1c2778 → 66b2146c → 3c8a37f3 (19s). Replaces 799da2f0 / 92932cef / af580643.
+
+## Round 20 (Dec 19): Video 6, Jellycat-style dance showcase
+RJ wanted the showcase clips more Jellycat-style (dancing). Kept the Starbucks opener.
+- **6-J1 couch dance** `e2bbed1d-d067-4ea5-9607-0d7a5050ac32`: 4 girls in all 4 onesies dancing on the sectional in a Christmas living room, a real golden and a frenchie hop up.
+- **6-J2 bedroom TikTok dance** `21263fe9-fd6b-4a2e-9450-5afba128fa08` (USED): 3 girls (golden, English bulldog, French bulldog) synced dance, faces visible, they break laughing, a golden jumps up at the end. Hoods render smaller than the masters.
+- Rejected: `addfabdc` (mascot faces). Alt: `68138996` (faces visible, calmer).
+- VIDEO 6 v4 = 101a4f68 → 3e1c2778 → e2bbed1d → 21263fe9.
