@@ -395,3 +395,12 @@ Ours (golden master): 2A store pegboard grab `176b725e` · 2B leg into the paw f
 ## D2-6 "ZARA X DOG MOMS" (R6, 18.9s → cap 13s)
 Source: mall atrium crowd of nurses, pan to the "Nike X Nurse" pop-up with an ambulance (0–6.8) → window mannequin in scrubs plus boxes (6.8–8.3) → gloved hands untie the gift box (8.3–9.9) → open box, tissue, shoes (9.9–11.1) → shoe held up to the camera (11.1–14.8) → worn, walking on a rug (14.8+).
 Ours (golden + Frenchie): 6A mall crowd of dog moms, pan to the "ZARA X DOG MOMS" pop-up with a giant red doghouse `e9aea9fd` · 6B window mannequin in the full golden onesie, ZARA boxes `0d130507` · 6C ZARA gift box untie → lid → tissue → golden head `843fcca0` · 6D golden head held up to the camera `62d3c916` · 6E worn, walking on the rug, a real golden play bows, she drops to all fours `1f37e4c0`
+
+## Day 2 edits: concepts 1, 2, 6 (Dec 19)
+All 18 clips rendered and were checked on contact sheets. Each video was cut to about 13s, and the last 2.2s carry a "Comment "WOOF" if you want one" end card, burned in (Inter ExtraBold on a dark band).
+- **D2-1 "DON'T show this to a French bulldog mom" (13.5s):** 1A 2.0–4.0, 1B 0.5–2.6, 1C 2.4–4.0, 1D 0.5–3.0, 1E 1.0–3.0, 1F 0.7–4.0 (end card).
+  - Weak spot: 1D, where the Frenchie hops onto the couch next to her, reads small at a distance.
+- **D2-2 "Dog moms, RUN" (13.4s):** 2A 1.5–3.0, 2B 0–2.2, 2C 1.5–3.5, 2D 0.5–2.5, 2E 0–1.2, 2F 0.5–2.5, 2G 1.5–4.0 (end card).
+  - 2B and 2E show bare human feet late in the clip, so they are trimmed early to cut them out.
+- **D2-6 "ZARA X DOG MOMS" (12.7s):** 6A 0.5–4.0 (the ZARA x DOG MOMS sign is visible), 6B 0–1.5, 6C 1.0–4.0, 6D 0–1.5, 6E 0.8–4.0 (end card).
+- No hook text or sounds were added; RJ adds them in-app.
