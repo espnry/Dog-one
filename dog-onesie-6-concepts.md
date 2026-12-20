@@ -561,3 +561,11 @@ Rerolls:
 - 6B passed after the audio line was reworded.
 - 4E was flagged again, so it was rendered with no audio. It has a silent track in the edit; RJ adds sound.
 - On the new account, firing 12 at once rejected 5 with a false "out of credits" error (it looks like a limit on concurrent jobs). Submitting in smaller groups works.
+
+### Day 1 remake fixes (RJ notes, Dec 20)
+- **1A** (`4cd9c809-44aa-4d42-afa5-46dc5d2553ef`): the boyfriend puts the hood on cleanly in one motion.
+- **1D** (`24bed5c7-db73-4744-8da2-4c9e8a46955a`): replaces the dog-bed gag. She sits on the couch in the onesie; the Frenchie jumps on her and licks the hood.
+- **3A**: first try `475b42e2` missed because the folded bundles faced the camera back-side out, so the dog faces didn't show. Used `acdd13ea-c858-46b3-b8d8-a63d54a87c62`: dog heads face the camera the whole 3-2-1, both dogs watch, bends on each count, onesies drop open on "one", dogs bite.
+- **6A** (`442ce644-3044-4099-934d-f4f3c76b930b`): H&M line in regular clothes, everyone holding the onesies, nobody wearing one.
+- **6B** (`aaa3529b-1b5d-456e-ad44-c6d95f42005f`): no dog in her arms. She picks up the onesie, shows off the hood face, then lets it unfold.
+- Restitched M1, M3 and M6 with the same trims as before.
