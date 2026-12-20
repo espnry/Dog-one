@@ -504,3 +504,12 @@ All three are 720x1280, 24 fps, from the same onesie account. Their audio is a m
 - **Structure:** the hook is a funny reveal (the walk-in, the unboxing, the zip-up), followed by 3–4 short reaction scenes of about 2.5–4s each, totaling about 15–17s.
 - **Correction (RJ, Dec 20):** keep the Christmas living rooms. The V1 look (real UGC, normal people, natural daylight, handheld) applies inside Christmas living rooms.
 - **Queued, waiting on RJ to top up credits:** remake the 6 Day-1 videos he re-sent (the face-visible versions) with the new rules: full-face hood, V1 look, viral reactions, playful biting, the wearer acting human. Hooks reuse their original prompts with the new rules swapped in. Uploads: `bbd3fd3b`, `ae1d6984`, `d2971845`, `b7f8a823`, `48aeff11`, `c7d04d13`.
+
+## New Higgsfield account (Dec 20): masters re-uploaded
+The old media IDs don't work on this account. New IDs:
+- Golden retriever: `af043ab1-ff93-43f6-b4e5-e78ddecf6a5c`
+- Tan lab: `bc2012da-2e39-45aa-bab1-b0f16b50e543`
+- English bulldog: `4fcf48d5-5220-4c71-b217-ecf967190ab1`
+- Frenchie: `8d462a6f-c3e5-4437-921e-ce33cfe5da96`
+
+`day1-remake-prompts.md` has been rebuilt with these IDs. Starting balance: 6010 credits (ultra plan).
