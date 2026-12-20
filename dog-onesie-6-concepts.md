@@ -573,3 +573,11 @@ Rerolls:
   - Used take 1, `aaf3cfdf-35d1-4a5a-9623-1fdb22bbd2c7`: he lowers the hood straight down like a helmet, it keeps its shape, then she turns around.
   - Skipped take 2, `892d2bdc-1876-4543-8557-67369384b049`: he pulls it up like a hoodie, and its lining flips for about half a second.
   - Lesson: keep the wearer's back to the camera during hood-on so the model never has to turn a human face into the dog face.
+- **More fixes from RJ:**
+  - **1A:** reverted to `4cd9c809`. RJ says that hook is perfect.
+  - **1B window:** the BOYFRIEND ALONE pulls the hood on himself. Used `ab2d05bd-3660-46cc-9318-f35dade1e0d8`: back to camera, lowers it like a helmet, paw on the glass, Frenchie tugs the tail.
+    - Alternate: `e696bb4b`.
+    - Dropped: `1aebc6ee` and `6f6c3d35`, where he put it on her, which RJ didn't ask for.
+  - **3A, matched 1:1 to the source:** folded square bundles cradled at waist to chest with the dog face out, bob on each count, lift by the hood overhead on "one" so it hangs to the floor, dogs watching then jumping. Used `ec701d0f-441d-43c4-94b6-4f603eb0ee29`.
+  - **3B:** new handheld hide-and-seek in a modern living room, peeking behind the sectional. Used `f71ae03a-0701-4fc0-856d-bd856d22aba2`.
+  - **6A:** folded bundles with dog faces showing, regular clothes. Used `9816084c-6ffe-4129-a7cf-b4e30e8f01ea`. Silent because the audio filter flagged it.
