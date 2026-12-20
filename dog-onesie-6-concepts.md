@@ -467,3 +467,38 @@ Nine showcase clips with the biting reaction. Each cut was trimmed to its most a
   - Order: H4 v2 0–3.6, zip-up ambush 0.4–4.0, doorway with shopping bags (bulldog jumps and bites the hood) `51031ddc` 0.3–3.0, sitting by the tree placing a present (bulldog pounces and bites the hood) `a375f9e8` 0.9–4.0.
   - New rule: in showcase clips, the wearer acts like a normal human (upright, using her hands), not like a dog.
 - **Two-girl Frenchie unboxing** (the same prompt as the lab/bulldog one): a brunette in a cream sweater and jeans and a blonde in a red sweater and leggings, with a black Frenchie and a fawn Frenchie that jump up and bite at the onesies. `dafdba10`
+
+## Day 3 references (Dec 20): LOCKED LOOK + REACTION MODEL
+RJ: video 1 is the look and quality for every video from now on; videos 2 and 3 are viral videos of the product. The way people react, how the product is shown off, how the dog reacts and how the camera moves all carry over.
+- Video 1: upload `0d4009fc`
+- Video 2: upload `dbd07d6c`
+- Video 3: upload `be3e21e4`
+All three are 720x1280, 24 fps, from the same onesie account. Their audio is a music bed, which RJ adds in-app.
+
+### V1 (17.7s), the look master. Caption: "The perfect gift for a dog lover doesn't exi-"
+- 0–2.7s: POV from the couch with socked feet up. Down the hallway, a guy in the bulldog onesie walks toward the camera with a real bulldog trotting beside him. He walks right into the lens, and the plush belly fills the frame as the transition.
+- 2.7–8.3s: messy garage (shelves, car, open door daylight). He steps into the onesie, pulls it up, puts his arms in, zips up, and pulls the hood over his head; his face is visible only before the hood goes on.
+- 8.3–11.25s: garage floor, low angle. The real bulldog sniffs his paw feet and circles him.
+- 11.25–13.7s: dog park in sun. The bulldog runs across the grass with a tennis ball and drops it at his feet; an older couple on a bench watches.
+- 13.7s to end: living room, rug, window light. He crouches; the bulldog goes nose to nose with the hood, stands up with his paws on the chest, and licks the hood's face.
+
+### V2 (15.7s). Caption: "The perfect gift for a dog mom doesn't exi-"
+- 0–3.6s: girl on a Central Park bench in the golden onesie zips up and pulls the hood on. Her real golden sits on the bench beside her; she stands next to him.
+- 3.6–6.3s: sidewalk. She walks toward the camera with the golden on a leash, matching, with pedestrians around.
+- 6.3–11.7s: NYC crosswalk with yellow cabs. She walks the golden across; a pedestrian passes close and stares.
+- 11.7s to end: at the corner, the golden sits beside her looking up. A stranger laughs in disbelief and people film on their phones.
+
+### V3 (17.2s). Caption: "Every dog mom NEEDS to see this"
+- 0–3.8s: POV over her lap. She slices the tape on a plain cardboard box while the Shih Tzu peeks over it, opens the flaps to the folded onesie with the head inside, and lifts the head out.
+- 3.8–6.25s: she holds the onesie up by the head right next to the real Shih Tzu at the same height; matching side by side, and the dog looks at it.
+- 6.25–9.2s: wearing it, kneeling on the carpet. The Shih Tzu sits beside her, she pets him, and the two heads are side by side in close-up.
+- 9.2–13.2s: she stands in the living room and turns slowly to show the front, back and tail, arms out, while the small dog sits at her feet watching.
+- 13.2s to end: she sits on the carpet against the couch; the Shih Tzu runs and jumps into her lap, she hugs him, and he licks the hood.
+
+### What carries over (LOCKED)
+- **Look:** real UGC, not staged. Normal-looking people, not models. Real lived-in places (garage, hallway, carpeted living room, dog park, city sidewalk, park bench). Natural daylight from windows or outdoors; true-to-life, slightly warm daylight color; handheld with natural shake and imperfect framing; casual phone-video feel. Outdoor and public settings are allowed, so not only Christmas living rooms.
+- **Product:** the hood covers the head and face fully (the locked full-face fit). The zip-up and hood-on moment is a key beat, with the face visible only before the hood goes on.
+- **Showing it off:** head held up next to the real dog at the same height; a slow full-body turn with arms out showing the tail; walking side by side with the matching dog on a leash; two heads side by side in close-up.
+- **Dog reactions:** sniffing the paw feet and circling; nose to nose with the hood; standing up with paws on the chest and licking the hood's face; jumping into her lap; bringing a ball; sitting beside the owner looking up; plus the locked playful biting on the head and tail.
+- **People reactions:** strangers staring, laughing in disbelief and filming on their phones; onlookers on a bench.
+- **Structure:** the hook is a funny reveal (the walk-in, the unboxing, the zip-up), followed by 3–4 short reaction scenes of about 2.5–4s each, totaling about 15–17s.
