@@ -513,3 +513,51 @@ The old media IDs don't work on this account. New IDs:
 - Frenchie: `8d462a6f-c3e5-4437-921e-ce33cfe5da96`
 
 `day1-remake-prompts.md` has been rebuilt with these IDs. Starting balance: 6010 credits (ultra plan).
+
+## Day 1 remakes: generated and edited (Dec 20, new account)
+All 28 clips use the new rules. Every clip had frames checked and dead space measured with motion.py. No end card.
+
+| Clip | Job ID |
+|---|---|
+| 1A | `b8de1a27-4fda-44aa-a497-e048c302ef27` |
+| 1B | `e7ab5162-cae6-461f-81cc-e4e4ea8f85d6` |
+| 1C | `fb35e329-c271-4e21-b34a-544a013fe444` |
+| 1D | `da747d07-144b-4cf5-89d8-c2c677d93b1d` |
+| 2A | `36fe1e3f-f3f5-4594-a38f-e4325b6a9f7d` |
+| 2B | `f744a390-0ee4-4c67-9dd2-cd4b681b450c` |
+| 2C | `9036264a-2af4-47b0-a530-90e17634d02d` |
+| 2D | `df1a7c6c-e957-406b-acd3-4d43c474987a` |
+| 3A | `99c7e515-bd36-4877-95ee-3a22e1d95f98` |
+| 3B | `0f0316cf-8e6a-41b0-87f7-38c5c93cd4a3` |
+| 3C | `af4de327-e9ca-45c2-a166-7c62731ff1c4` |
+| 3D | `c466da29-d3e2-4fd7-9ecb-3d5740fb0dca` |
+| 4A | `bf90b7ed-7df3-4d19-89f0-475c557dc644` |
+| 4B | `26a9a971-ef3d-41f0-afa3-5a01746b2c6c` |
+| 4C | `cfa7e5fd-a003-4052-a07e-468be5d45eb4` |
+| 4D | `daa87735-3c48-473b-b90e-49dcb3513fd3` |
+| 4E | `dfc62651-c42b-4c74-ae80-9cbfabbe9787` |
+| 4F | `8f3826f3-0c9d-4f48-aeee-30fb4857736b` |
+| 5A | `b4e386d8-60ce-4e11-8546-32c2e4d04c10` |
+| 5B | `e0fa69bc-8f78-4bc8-a92e-ad5d7150ab4c` |
+| 5C | `b9b21287-f438-449e-a0a7-f6d163ffbbc7` |
+| 5D | `bfdf5e65-c7df-4984-aff8-56bfb770f7eb` |
+| 5E | `1057ca23-ff71-4a56-96f6-d1d23b49283b` |
+| 6A | `ae699959-e152-427b-99ac-4de73b15b19e` |
+| 6B | `143e5863-338f-4c03-afff-0d07afb907f4` |
+| 6C | `0ba8f7d1-bef2-4056-aa32-bb311733ad7e` |
+| 6D | `7b7a13ce-34b5-4b07-bf86-5431737907de` |
+| 6E | `19779420-cce1-4893-9ab0-db8b003d525a` |
+
+Trims (clip in–out seconds):
+- **M1** (14.8s): 1A 0–5, 1B 0–3.2, 1C 1.5–4, 1D 0–4
+- **M2** (20.1s): 2A 0–5, 2B 0–3, 2C 0–4, 2D 0–8
+- **M3** (17.0s): 3A 0–6, 3B 0–4, 3C 0–3, 3D 0–4
+- **M4** (23.6s): 4A 0–5, 4B 0–5, 4C 1.5–4, 4D 0–4, 4E 0–3.5, 4F 0.5–4
+- **M5** (19.1s): 5A 0–5, 5B 0.5–3.5, 5C 1–4, 5D 0–4, 5E 0–4
+- **M6** (20.6s): 6A 0–5, 6B 0–4, 6C 0–4, 6D 0–4, 6E 0–3.6
+
+Rerolls:
+- 4E (vacuum) and 6B (table) were flagged by Higgsfield's audio filter on the first try.
+- 6B passed after the audio line was reworded.
+- 4E was flagged again, so it was rendered with no audio. It has a silent track in the edit; RJ adds sound.
+- On the new account, firing 12 at once rejected 5 with a false "out of credits" error (it looks like a limit on concurrent jobs). Submitting in smaller groups works.
