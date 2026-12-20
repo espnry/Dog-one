@@ -502,3 +502,5 @@ All three are 720x1280, 24 fps, from the same onesie account. Their audio is a m
 - **Dog reactions:** sniffing the paw feet and circling; nose to nose with the hood; standing up with paws on the chest and licking the hood's face; jumping into her lap; bringing a ball; sitting beside the owner looking up; plus the locked playful biting on the head and tail.
 - **People reactions:** strangers staring, laughing in disbelief and filming on their phones; onlookers on a bench.
 - **Structure:** the hook is a funny reveal (the walk-in, the unboxing, the zip-up), followed by 3–4 short reaction scenes of about 2.5–4s each, totaling about 15–17s.
+- **Correction (RJ, Dec 20):** keep the Christmas living rooms. The V1 look (real UGC, normal people, natural daylight, handheld) applies inside Christmas living rooms.
+- **Queued, waiting on RJ to top up credits:** remake the 6 Day-1 videos he re-sent (the face-visible versions) with the new rules: full-face hood, V1 look, viral reactions, playful biting, the wearer acting human. Hooks reuse their original prompts with the new rules swapped in. Uploads: `bbd3fd3b`, `ae1d6984`, `d2971845`, `b7f8a823`, `48aeff11`, `c7d04d13`.
