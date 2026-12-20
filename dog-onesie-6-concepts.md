@@ -569,3 +569,7 @@ Rerolls:
 - **6A** (`442ce644-3044-4099-934d-f4f3c76b930b`): H&M line in regular clothes, everyone holding the onesies, nobody wearing one.
 - **6B** (`aaa3529b-1b5d-456e-ad44-c6d95f42005f`): no dog in her arms. She picks up the onesie, shows off the hood face, then lets it unfold.
 - Restitched M1, M3 and M6 with the same trims as before.
+- **1A redo (morph fix):** RJ said the hood-on in `4cd9c809` morphed. Two new takes with her back to the camera while the hood goes on.
+  - Used take 1, `aaf3cfdf-35d1-4a5a-9623-1fdb22bbd2c7`: he lowers the hood straight down like a helmet, it keeps its shape, then she turns around.
+  - Skipped take 2, `892d2bdc-1876-4543-8557-67369384b049`: he pulls it up like a hoodie, and its lining flips for about half a second.
+  - Lesson: keep the wearer's back to the camera during hood-on so the model never has to turn a human face into the dog face.
