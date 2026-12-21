@@ -581,3 +581,7 @@ Rerolls:
   - **3A, matched 1:1 to the source:** folded square bundles cradled at waist to chest with the dog face out, bob on each count, lift by the hood overhead on "one" so it hangs to the floor, dogs watching then jumping. Used `ec701d0f-441d-43c4-94b6-4f603eb0ee29`.
   - **3B:** new handheld hide-and-seek in a modern living room, peeking behind the sectional. Used `f71ae03a-0701-4fc0-856d-bd856d22aba2`.
   - **6A:** folded bundles with dog faces showing, regular clothes. Used `9816084c-6ffe-4129-a7cf-b4e30e8f01ea`. Silent because the audio filter flagged it.
+- **Round 3 (RJ):**
+  - **1B window:** the hood must be ATTACHED to the onesie, so he pulls it up off his back and over his head like a hoodie. Used `006fcaaf-c75d-4f83-82b2-62b1feac6655`. Skipped `baaf8e91` because the hood went on, off, then on again.
+  - **3A:** used the VERY ORIGINAL Day 1 prompt (93d27cb1) word for word, adding only the real golden and lab watching and then biting. Job `2320e3d4-d8b8-4c63-9de1-443df6398458`; the audio has three separate count words plus "let's see how it comes out."
+  - **Lesson:** when RJ says "use the original prompt", pull the exact text from the log and only add what he asks for.
