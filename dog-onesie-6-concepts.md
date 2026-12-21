@@ -586,3 +586,4 @@ Rerolls:
   - **3A:** used the VERY ORIGINAL Day 1 prompt (93d27cb1) word for word, adding only the real golden and lab watching and then biting. Job `2320e3d4-d8b8-4c63-9de1-443df6398458`; the audio has three separate count words plus "let's see how it comes out."
   - **Lesson:** when RJ says "use the original prompt", pull the exact text from the log and only add what he asks for.
 - **3B (round 4):** RJ asked for the smaller house with several people in the onesies and a more dynamic handheld shot. Used `2b47df2a-2171-4b47-b2f1-7023f568c150`: three friends peek over a gray sectional in front of a fairy-light wall, and the goldens jump up on them. Skipped `bf5a8bbf` because the hoods opened up and showed faces.
+- **3B (final):** RJ chose the very first showcase clip, the couch dance `0f0316cf-8e6a-41b0-87f7-38c5c93cd4a3`.
